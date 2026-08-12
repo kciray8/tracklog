@@ -14,6 +14,9 @@ You should see something like that in the terminal:
 
 How to search the knowledge base by term:
     ?- search_term(jack).
+
+How to search by predicate
+    ?- search(implemented_on(jack, _, _)).
 */
 
 :- asserta(user:file_search_path(library, prototracker/libs)).
@@ -186,7 +189,7 @@ text(attended_lessons_in_total_on(Person, DancingStyle, School, Date, HowLong)) 
     hours_in_total(HowLong), " on ",
     chrono(Date).
 
-% "I attended bachata lessons of Adham Dancing School for 1 hour in total on June 10, 2026"
+% "I attended bachata lessons of Adams Dance Studio for 1 hour in total on June 10, 2026"
 tracked(attended_lessons_in_total_on(jack, bachata, adams_dance_studio, date(2026, 06, 10), 1)).
 
 % === Example #4: Programming Tracker ===
